@@ -1,6 +1,6 @@
 {
   "name": "@sharpapi/sharpapi-node-translate-document",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "SharpAPI.com Node.js SDK for translating whole documents (DOCX, XLSX, JSON, YAML, PO) with their formatting kept",
   "main": "src/index.js",
   "scripts": {
