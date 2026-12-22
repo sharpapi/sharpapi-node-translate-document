@@ -1,0 +1,47 @@
+{
+  "name": "@sharpapi/sharpapi-node-translate-document",
+  "version": "1.0.0",
+  "description": "SharpAPI.com Node.js SDK for translating whole documents (DOCX, XLSX, JSON, YAML, PO) with their formatting kept",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "release": "release-it"
+  },
+  "keywords": [
+    "sharpapi",
+    "ai-powered",
+    "api",
+    "ai api",
+    "translation",
+    "document translation",
+    "docx",
+    "xlsx",
+    "i18n",
+    "localization",
+    "po",
+    "yaml",
+    "json"
+  ],
+  "author": "Dawid Makowski <contact@sharpapi.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sharpapi/sharpapi-node-translate-document.git"
+  },
+  "files": [
+    "src"
+  ],
+  "dependencies": {
+    "@sharpapi/sharpapi-node-core": "^1.4.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "release-it": "^21.3.0"
+  }
+}
