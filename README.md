@@ -7,6 +7,8 @@
 
 Translate whole DOCX, XLSX, JSON, YAML and PO files, keeping formatting, keys and placeholders. Powered by [SharpAPI](https://sharpapi.com/).
 
+Learn more about the [Document Translation API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/document-translator) on SharpAPI.com.
+
 ## Installation
 
 ```bash
@@ -67,6 +69,7 @@ API errors throw `SharpApiError` (exported by this package) with `statusCode` an
 
 - Endpoint: `POST /content/translate_document`
 - [Issues](https://github.com/sharpapi/sharpapi-node-translate-document/issues) · contact@sharpapi.com
+- Related APIs: [Advanced Text Translator API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/advanced-text-translator) · [Proofread & Grammar Checker API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/proofread-grammar-checker) · [Summarize Text API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/summarize-text)
 
 ## License
 
